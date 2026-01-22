@@ -1,0 +1,9 @@
+order_id,order_date,product_id,product_name,quantity,price,customer_id,region
+101,2026-01-01,P001,Mobile,2,15000,C001,West
+102,2026-01-01,P002,Laptop,1,55000,C002,North
+103,2026-01-01,P003,Headphones,3,2000,C003,East
+104,2026-01-02,P001,Mobile,1,15000,C004,South
+105,2026-01-02,P004,Keyboard,2,1200,C005,West
+106,2026-01-02,P002,Laptop,,55000,C006,North
+107,2026-01-03,P003,Headphones,1,2000,,East
+108,2026-01-03,P005,Mouse,5,800,C007,South
